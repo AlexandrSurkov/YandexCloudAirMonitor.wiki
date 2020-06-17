@@ -33,11 +33,13 @@
 ```
 
 Данные от устройства будут отправляться в [Yandex IoT Core](https://cloud.yandex.ru/services/iot-core) откуда с помощью [Yandex Cloud Functions](https://cloud.yandex.ru/services/functions) передаются в:
-- [Yandex.Monitoring](https://cloud.yandex.ru/services/monitoring) - сервис, где можно создать дашборд с оперативными данными от датчика и настроить оповещения (по email или СМС) о событиях.
+- [Yandex.Monitoring](https://cloud.yandex.ru/services/monitoring) - сервис, где можно создать дашборд с оперативными данными от датчика и настроить оповещения (по email или СМС) о событиях. 
 - [Yandex Managed Service for PostgreSQL](https://cloud.yandex.ru/services/managed-postgresql) - кластер базы данных на основе СУБД PostgreSQL, в котором будет храниться история изменения показаний датчиков
 
 Дополнительно мы сделаем дашборд в DataLens, который позволит просмотривать исторические данные из PostgreSQL.
 Также с помощью Yandex Cloud Functons мы сделаем интеграцию с Умным Домом Яндекса и научим Алису озвучивать показания нашего датчика.
+
+Причем интеграция с Алисой и отправка данных в Yandex.Monitoring будет сделана на полностью бессерверной архитектуре - без использования виртуальных машин.
 
 Если вам не удобно собирать датчик, то вы можее использовать один из двух эмуляторов:
  - На базе Yandex Cloud Functions на NodeJS
