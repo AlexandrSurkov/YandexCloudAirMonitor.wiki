@@ -14,7 +14,7 @@
 
 ![](https://github.com/AlexandrSurkov/YandexCloudAirMonitor/blob/master/Images/Registry2.png)
 
-### Устройств
+### Создание устройств
 
 Инструкция по созданию устройств с помощью CLI или Terraform провайдера находится [тут](https://cloud.yandex.ru/docs/iot-core/operations/device/device-create). Также вы можете воспользоваться консолью:
 
