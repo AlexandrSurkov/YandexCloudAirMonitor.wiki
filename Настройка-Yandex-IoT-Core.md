@@ -26,4 +26,4 @@
 
 Создайте два устройства:
 
-![](https://github.com/AlexandrSurkov/YandexCloudAirMonitor/blob/master/Images/device3.png)
+![](https://github.com/AlexandrSurkov/YandexCloudAirMonitor/blob/master/Images/devices.png)
