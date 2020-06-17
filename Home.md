@@ -51,4 +51,9 @@
  - [Сборка устройства](https://github.com/AlexandrSurkov/YandexCloudAirMonitor/wiki/%D0%A1%D0%B1%D0%BE%D1%80%D0%BA%D0%B0-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0)
  - Использование эмулятора
  - Функция для отправки данных в Yandex Monitoring
+ - Настройка Yandex Monitoring
+ - Функция для отправки данных в PostgreSQL
+ - Настройка DataLens
+ - Функция для Интеграции с Умным Домом Яндекса
+ - Настройка Умного Дома Яндекса
 
